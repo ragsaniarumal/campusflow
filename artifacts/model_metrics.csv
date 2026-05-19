@@ -1,0 +1,4 @@
+model,mae,wmape,high_crowd_f1
+Seasonal median,20.582663,0.22492,0.121622
+Context model,19.121928,0.208957,0.18241
+Context + recent crowd,14.462997,0.158046,0.443243

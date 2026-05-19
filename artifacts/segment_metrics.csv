@@ -1,0 +1,5 @@
+segment,n,mae,wmape
+All test periods,4851,14.462997,0.158046
+Rainy periods,672,14.19162,0.170245
+Exam week,2541,16.540433,0.166116
+Campus event,91,21.771722,0.174143
